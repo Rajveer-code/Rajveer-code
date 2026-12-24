@@ -27,9 +27,9 @@ BLOCKS = [
     ("row", "NLP",     "FinBERT · Transformers · SHAP · RAG"),
     ("row", "Lang",    "Python · R · SQL"),
     ("section", "— Highlights"),
-    ("bullet", "1 paper accepted (IEEE) · 3 under review"),
+    ("bullet", "1 published (IEEE) · 5 preprints and manuscripts"),
     ("bullet", "HMDA 42M · BRFSS 1.28M · NHANES · 14.5k calls"),
-    ("bullet", "TrustShift — 4-domain deployment-shift audit"),
+    ("bullet", "Next: AI security under deployment shift"),
 ]
 
 # ---- layout / palette (mirrors the reference card) ------------------------
